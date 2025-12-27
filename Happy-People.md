@@ -1,5 +1,0 @@
-# Happy People
-
-## About
-
-
